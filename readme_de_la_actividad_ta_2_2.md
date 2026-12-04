@@ -21,9 +21,7 @@
 
 ## Contenido del Repositorio
 
-- `TA-2.2_EDA_Documentado_UIDE.pdf` — Informe técnico documentado (3 a 5 páginas) con las seis secciones obligatorias de la rúbrica, perfilado univariado, auditoría de valores nulos (`MAR`/`MNAR` y $V$ de Cramér), relaciones multivariadas, detección de *outliers* (`IQR` y `Z-score`), demostración cuantitativa de *The Memory Wall* y dictamen hacia Apache Spark.
 - `TA2_2_EDA_MemoryWall_GUIDE_Colab (1).ipynb` — Cuaderno reproducible con código y salidas ejecutadas para cada etapa del análisis.
-- `tabla_perfilado_univariado_abedjan.csv` — Diccionario y perfilado univariado exportado desde el cuaderno bajo la taxonomía de Abedjan et al. (2015).
 - `README.md` — Documentación general del repositorio y guía de reproducción.
 
 > **Nota:** Los archivos de datos masivos (`GUIDE_Test.csv` y `GUIDE_Train.csv`) no se almacenan en este repositorio; el cuaderno los descarga o localiza automáticamente mediante `kagglehub` o Google Drive.
